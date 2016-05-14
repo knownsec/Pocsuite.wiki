@@ -22,7 +22,7 @@ Pocsuite 是由[知道创宇安全研究团队](http://www.knownsec.com/)打造�
 $ pip install pocsuite
 ```
 
-或者点击[链接](https://github.com/knownsec/Pocsuite/archive/master.zip) 下载最新版的zip源码包，并解压安装:
+或者点击 [链接](https://github.com/knownsec/Pocsuite/archive/master.zip) 下载最新版的zip源码包，并解压安装:
 
 ```
 $ wget https://github.com/knownsec/Pocsuite/archive/master.zip
@@ -35,18 +35,15 @@ $ unzip master.zip
 
 ## 文档
 
-Pocsuite相关的**帮助/开发文档**, 请查阅目录 [```docs```](../../docs) .
+Pocsuite相关的**帮助/开发文档**, 请查阅目录 [```docs```](https://github.com/knownsec/Pocsuite/blob/master/docs/) .
 
-* [如何直接使用 Pocsuite 测试漏洞](https://github.com/knownsec/Pocsuite/blob/master/docs/INTEGRATE.md)
-* [如何基于 Pocsuite 开发 PoC Exp](https://github.com/knownsec/Pocsuite/blob/master/docs/CODING.md)
-* [如何在应用里集成 Pocsuite](https://github.com/knownsec/Pocsuite/blob/master/docs/INTEGRATE.md)
 
 ## 功能
 
 
 **漏洞测试框架**
 
-Pocsuite 采用 Python 编写，支持验证与利用两种插件模式，你可以指定单个目标或者从文件导入多个目标，使用单个 PoC 或者 PoC 集合进行漏洞的验证或利用。可以使用命令行模式进行调用，也支持类似 Metaspolit 的交互模式进行处理，除此之外，还包含了一些基本的如输出结果报告等功能。（[使用方法参考《Pocsuite 使用方法》](./USAGE-zh.md)）
+Pocsuite 采用 Python 编写，支持验证与利用两种插件模式，你可以指定单个目标或者从文件导入多个目标，使用单个 PoC 或者 PoC 集合进行漏洞的验证或利用。可以使用命令行模式进行调用，也支持类似 Metaspolit 的交互模式进行处理，除此之外，还包含了一些基本的如输出结果报告等功能。
 
 **PoC/Exp 开发包**
 
@@ -66,7 +63,7 @@ Pocsuite 还集成了 Seebug 与 ZoomEye API，通过该功能，你可以通过
 1. 如果有好的点子或问题，可以在 [issues](https://github.com/knownsec/Pocsuite/issues) 板块提出来。
 2. 创建 [Pocsuite](https://github.com/knownsec/Pocsuite) 分支，开始维护自己的代码.
 3. 需要解决的问题，请附上详细的错误信息，以便开发/测试人员复现。已经解决的问题，请提交测试结果信息，确保所有功能按照预期正确运行。
-4. 请确认提交的请求已经被处理，并获得感谢。(添加相关人员到[感谢名单列表](https://github.com/knownsec/Pocsuite/blob/dev/docs/THANKS.md).
+4. 请确认提交的请求已经被处理，并获得感谢。(添加相关人员到[感谢名单列表])(https://github.com/knownsec/Pocsuite/blob/dev/docs/THANKS.md).
 
 
 ## 友情链接
