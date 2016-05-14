@@ -63,7 +63,7 @@ Pocsuite 还集成了 Seebug 与 ZoomEye API，通过该功能，你可以通过
 1. 如果有好的点子或问题，可以在 [issues](https://github.com/knownsec/Pocsuite/issues) 板块提出来。
 2. 创建 [Pocsuite](https://github.com/knownsec/Pocsuite) 分支，开始维护自己的代码.
 3. 需要解决的问题，请附上详细的错误信息，以便开发/测试人员复现。已经解决的问题，请提交测试结果信息，确保所有功能按照预期正确运行。
-4. 请确认提交的请求已经被处理，并获得感谢。(添加相关人员到[感谢名单列表])(https://github.com/knownsec/Pocsuite/blob/dev/docs/THANKS.md).
+4. 请确认提交的请求已经被处理，并获得感谢。添加相关人员到 [感谢名单列表](https://github.com/knownsec/Pocsuite/blob/dev/docs/THANKS.md).
 
 
 ## 友情链接
