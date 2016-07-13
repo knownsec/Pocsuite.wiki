@@ -3,7 +3,7 @@ This document talks about how to generate a random string / number in the cleane
 To generate a random string, you need to import the library first. The following is an example of using the library in python interactive shell.
 
 ```
->>> import pocsuite.lib.utils.randoms as randoms
+>>> from pocsuite.lib.utils import randoms
 ```
 
 It can also be used in poc(s) files, and has core functions as follow:
