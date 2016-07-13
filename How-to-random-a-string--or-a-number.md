@@ -84,7 +84,7 @@ generate a random upper string with alpha chars
 generate a random string with alpha and numerals chars
 
 ```
->>> randoms. rand_text_alphanumeric(4)
+>>> randoms.rand_text_alphanumeric(4)
 '4xZT'
 ```
 
@@ -93,7 +93,7 @@ generate a random string with alpha and numerals chars
 generate a random string with numerals chars
 
 ```
->>> randoms. rand_text_numeric(4)
+>>> randoms.rand_text_numeric(4)
 '5386'
 ```
 
