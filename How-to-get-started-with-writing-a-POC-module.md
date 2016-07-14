@@ -110,9 +110,12 @@ class TestPOC(POCBase):
 register(TestPOC)
 ```
 
-  - **verify mode**, used to check if a vuln/bug exists or not, and doesn't send exploit payload (ex: execute a command, gain a new shell).
-  - **attack mode**, used to exploit the target in your way.
+**verify mode**, used to check if a vuln/bug exists or not, and doesn't send exploit payload (ex: execute a command, gain a new shell).
 
+**attack mode**, used to exploit the target in your way.
+
+
+----
 
   - The **name** field begin with the name of the vendor, followed by the software.Ideally the "Root Cause" field means which component or function the bug is found. And finally, the type of vulnerability the module is exploiting.
 
