@@ -81,7 +81,7 @@ class TestPOC(POCBase):
 register(TestPOC)
 ```
 
-A POC has double run-mode, **verify mode** and **attack mode**.
+A POC module has double run-mode, **verify mode** and **attack mode**.
 
 ```
 from pocsuite.poc import POCBase, Output
