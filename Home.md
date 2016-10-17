@@ -26,3 +26,4 @@ Pocsuite is an open-sourced remote vulnerability testing and proof-of-concept de
 - [How to generate a random string or a number](https://github.com/knownsec/Pocsuite/wiki/How-to-random-a-string--or-a-number)
 - [How to use the seebug api](https://github.com/knownsec/Pocsuite/wiki/How-to-use-the-seebug-api)
 - [How to use the cannon api](https://github.com/knownsec/Pocsuite/wiki/How-to-use-the-cannon-api)
+- [How to use the webshell api](https://github.com/knownsec/Pocsuite/wiki/How-to-use-the-webshell-api)
